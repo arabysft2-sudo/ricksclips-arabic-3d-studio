@@ -1,0 +1,539 @@
+{
+  "factory_version": "2.0-ricksclips-ar-studio",
+  "total_episodes": 33,
+  "resolution": [
+    1440,
+    2560
+  ],
+  "fps": 30,
+  "episodes": [
+    {
+      "id": "ep01",
+      "slug": "ancient_earthquake_jar",
+      "arabic_title": "الجرّة التي أنذرت إمبراطورية كاملة قبل الزلزال",
+      "environment_biome": "imperial_throne_hall_and_hillside",
+      "hero_glb_assets": [
+        "bronze_dragon_jar.glb",
+        "pendulum_cutaway.glb"
+      ],
+      "lighting_preset": "torch_throne_hall",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep02",
+      "slug": "railroad_thermal_gaps",
+      "arabic_title": "لماذا تنهار السكك الحديدية المثالية في الصيف؟",
+      "environment_biome": "red_rock_canyon_bridge",
+      "hero_glb_assets": [
+        "steam_train.glb",
+        "buckling_rails.glb"
+      ],
+      "lighting_preset": "canyon_noon_heat",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "CRANE_REVEAL"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep03",
+      "slug": "second_draw_reflex",
+      "arabic_title": "لماذا يفوز من يسحب مسدسه ثانياً دائماً؟",
+      "environment_biome": "western_main_street_and_saloon",
+      "hero_glb_assets": [
+        "revolver_bullet.glb",
+        "telegraph_brain_booth.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "PUPIL_MATCH_CUT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep04",
+      "slug": "space_toilet_stars",
+      "arabic_title": "لماذا يُمنع سحب السيفون في الفضاء؟",
+      "environment_biome": "orbital_spacecraft_and_nasa_control",
+      "hero_glb_assets": [
+        "lodestar_ship.glb",
+        "ice_crystal_spray.glb"
+      ],
+      "lighting_preset": "space_sci_fi_hud",
+      "signature_moves": [
+        "CUTAWAY_ORBIT",
+        "CRANE_REVEAL"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep05",
+      "slug": "storm_oil_sailors",
+      "arabic_title": "السائل الغريب الذي كان يهدّئ أمواج المحيط فوراً",
+      "environment_biome": "stormy_wooden_galleon_deck",
+      "hero_glb_assets": [
+        "galleon_ship.glb",
+        "oil_surface_waves.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep06",
+      "slug": "clothoid_rollercoaster",
+      "arabic_title": "الشكل الهندسي الذي أنقذ ركّاب الأفعوانية من الموت",
+      "environment_biome": "vintage_amusement_park_3d",
+      "hero_glb_assets": [
+        "rollercoaster_loop.glb",
+        "g_force_gauge.glb"
+      ],
+      "lighting_preset": "canyon_noon_heat",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep07",
+      "slug": "pink_prison_cell",
+      "arabic_title": "لماذا طلى سجن كامل زنزاناته باللون الوردي؟",
+      "environment_biome": "concrete_prison_corridor",
+      "hero_glb_assets": [
+        "pink_cell_room.glb",
+        "heart_rate_monitor.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "HOLD_PUSH",
+        "PUPIL_MATCH_CUT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep08",
+      "slug": "grave_safety_bell",
+      "arabic_title": "الحقيقة المرعبة خلف جرس القبر القديم",
+      "environment_biome": "foggy_victorian_cemetery",
+      "hero_glb_assets": [
+        "victorian_tomb.glb",
+        "underground_coffin_cutaway.glb"
+      ],
+      "lighting_preset": "torch_throne_hall",
+      "signature_moves": [
+        "CUTAWAY_ORBIT",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep09",
+      "slug": "mine_salting_scam",
+      "arabic_title": "الخدعة التي باعت مناجم فارغة بملايين الدولارات",
+      "environment_biome": "underground_gold_mine_tunnel",
+      "hero_glb_assets": [
+        "shotgun_gold_dust.glb",
+        "mine_cart.glb"
+      ],
+      "lighting_preset": "torch_throne_hall",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep10",
+      "slug": "cart_stopped_army",
+      "arabic_title": "كيف أوقفت عربة خشبية واحدة جيشاً كاملاً؟",
+      "environment_biome": "medieval_mountain_pass",
+      "hero_glb_assets": [
+        "wooden_supply_cart.glb",
+        "medieval_legion.glb"
+      ],
+      "lighting_preset": "canyon_noon_heat",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep11",
+      "slug": "target_fixation_crash",
+      "arabic_title": "الغريزة العقلية التي تجعلك تصطدم بما تحاول تفاديه",
+      "environment_biome": "mountain_highway_curve",
+      "hero_glb_assets": [
+        "motorcycle_rig.glb",
+        "road_cone_hazard.glb"
+      ],
+      "lighting_preset": "canyon_noon_heat",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "PUPIL_MATCH_CUT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep12",
+      "slug": "mirror_horse_race",
+      "arabic_title": "كيف تلاعب رجل واحد بسباق خيول باستخدام مرآة؟",
+      "environment_biome": "vintage_racecourse_grandstand",
+      "hero_glb_assets": [
+        "racehorses.glb",
+        "heliograph_mirror.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "BULLET_TRACK"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep13",
+      "slug": "prisoner_bank_tunnel",
+      "arabic_title": "السجين الذي حفر نفقاً... فخرج داخل خزنة بنك",
+      "environment_biome": "underground_sewer_and_vault",
+      "hero_glb_assets": [
+        "bank_vault_door.glb",
+        "tunnel_cutaway.glb"
+      ],
+      "lighting_preset": "torch_throne_hall",
+      "signature_moves": [
+        "CUTAWAY_ORBIT",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep14",
+      "slug": "samurai_flying_thunder",
+      "arabic_title": "السلاح الصغير الذي أرعب محاربي الساموراي",
+      "environment_biome": "feudal_japanese_castle_courtyard",
+      "hero_glb_assets": [
+        "iron_thunder_bomb.glb",
+        "samurai_armor.glb"
+      ],
+      "lighting_preset": "torch_throne_hall",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "CRANE_REVEAL"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep15",
+      "slug": "scratch_ticket_pattern",
+      "arabic_title": "الرجل الذي كان يعرف تذاكر اليانصيب الرابحة بالنظر",
+      "environment_biome": "corner_convenience_store_3d",
+      "hero_glb_assets": [
+        "lottery_counter.glb",
+        "micro_number_grid.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "PUPIL_MATCH_CUT",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep16",
+      "slug": "furniture_moving_burglar",
+      "arabic_title": "اللص الذي لم يسرق شيئاً... فقط حرّك الأثاث 5 سم",
+      "environment_biome": "suburban_living_room_night",
+      "hero_glb_assets": [
+        "living_room_set.glb",
+        "floor_grid_measure.glb"
+      ],
+      "lighting_preset": "space_sci_fi_hud",
+      "signature_moves": [
+        "HOLD_PUSH",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep17",
+      "slug": "japan_gambling_window",
+      "arabic_title": "النافذة الصغيرة التي تتجاوز قانون القمار في اليابان",
+      "environment_biome": "neon_tokyo_alley_and_parlor",
+      "hero_glb_assets": [
+        "pachinko_hall.glb",
+        "exchange_window.glb"
+      ],
+      "lighting_preset": "space_sci_fi_hud",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep18",
+      "slug": "fudai_seawall_mayor",
+      "arabic_title": "العمدة الذي سخروا منه 30 عاماً... ثم أنقذ قريته بالكامل",
+      "environment_biome": "coastal_japanese_fishing_village",
+      "hero_glb_assets": [
+        "concrete_floodgate.glb",
+        "tsunami_wave.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep19",
+      "slug": "microwave_melted_chocolate",
+      "arabic_title": "قطعة شوكولاتة ذائبة اخترعت جهازاً في كل مطبخ",
+      "environment_biome": "1945_radar_laboratory",
+      "hero_glb_assets": [
+        "magnetron_tube.glb",
+        "popcorn_kernels.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "CUTAWAY_ORBIT",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep20",
+      "slug": "doctor_drank_bacteria",
+      "arabic_title": "الطبيب الذي شرب بكتيريا قاتلة ليثبت أنه على حق",
+      "environment_biome": "1984_australian_hospital_lab",
+      "hero_glb_assets": [
+        "petri_dish_beaker.glb",
+        "stomach_cutaway.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "PUPIL_MATCH_CUT",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep21",
+      "slug": "bridge_soldiers_resonance",
+      "arabic_title": "كيف أسقط 74 جندياً جسراً حديدياً بمجرد المشي عليه؟",
+      "environment_biome": "1831_english_suspension_bridge",
+      "hero_glb_assets": [
+        "iron_suspension_bridge.glb",
+        "resonance_wave.glb"
+      ],
+      "lighting_preset": "canyon_noon_heat",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep22",
+      "slug": "airplane_survivorship_armor",
+      "arabic_title": "لماذا أمر عالم رياضيات بتدريع الأماكن السليمة في الطائرات؟",
+      "environment_biome": "ww2_aircraft_hangar",
+      "hero_glb_assets": [
+        "bomber_plane_dots.glb",
+        "blueprint_overlay.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep23",
+      "slug": "submarine_screen_door_valve",
+      "arabic_title": "الصمام البسيط الذي يمنع الغواصات من الانسحاق في الأعماق",
+      "environment_biome": "deep_ocean_submarine_interior",
+      "hero_glb_assets": [
+        "submarine_hull.glb",
+        "pressure_valve.glb"
+      ],
+      "lighting_preset": "space_sci_fi_hud",
+      "signature_moves": [
+        "CUTAWAY_ORBIT",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep24",
+      "slug": "elevator_mirror_trick",
+      "arabic_title": "لماذا وضعت الفنادق مرايا بجانب المصاعد البطيئة؟",
+      "environment_biome": "art_deco_hotel_lobby",
+      "hero_glb_assets": [
+        "brass_elevator.glb",
+        "lobby_mirror.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "HOLD_PUSH",
+        "PUPIL_MATCH_CUT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep25",
+      "slug": "random_number_illusion",
+      "arabic_title": "لماذا يعجز الدماغ البشري عن اختيار رقم عشوائي؟",
+      "environment_biome": "minimalist_psychology_lab",
+      "hero_glb_assets": [
+        "number_wheel_3d.glb",
+        "heatmap_brain.glb"
+      ],
+      "lighting_preset": "space_sci_fi_hud",
+      "signature_moves": [
+        "PUPIL_MATCH_CUT",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep26",
+      "slug": "teleportation_copy_paradox",
+      "arabic_title": "لو اخترع البشر الانتقال الآني... هل ستظل أنت نفس الشخص؟",
+      "environment_biome": "ny_and_tokyo_glass_pods",
+      "hero_glb_assets": [
+        "teleport_pod.glb",
+        "atom_scanner_cutaway.glb"
+      ],
+      "lighting_preset": "space_sci_fi_hud",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep27",
+      "slug": "roman_concrete_seawater",
+      "arabic_title": "السبب الخفي الذي يجعل خرسانة الرومان تقوى بماء البحر",
+      "environment_biome": "ancient_roman_harbor_pier",
+      "hero_glb_assets": [
+        "roman_pier.glb",
+        "mineral_crystal_zoom.glb"
+      ],
+      "lighting_preset": "canyon_noon_heat",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep28",
+      "slug": "pirate_cannonball_levels",
+      "arabic_title": "أنواع قذائف القراصنة التي لم تكن تعرف بوجودها",
+      "environment_biome": "1700s_caribbean_ship_battle",
+      "hero_glb_assets": [
+        "chain_shot_cannon.glb",
+        "ship_mast_rig.glb"
+      ],
+      "lighting_preset": "canyon_noon_heat",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "CRANE_REVEAL"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep29",
+      "slug": "knight_tournament_loophole",
+      "arabic_title": "الفارس الذي استغل ثغرة قانونية ليهزم كل خصومه بلا قتال",
+      "environment_biome": "medieval_jousting_arena",
+      "hero_glb_assets": [
+        "jousting_lance.glb",
+        "royal_rulebook.glb"
+      ],
+      "lighting_preset": "warm_golden_vs_cool_blue",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep30",
+      "slug": "spear_vs_shield_paradox",
+      "arabic_title": "ماذا يحدث فعلاً لو اصطدم رمح لا يتوقف بدرع لا ينكسر؟",
+      "environment_biome": "ancient_chinese_market_square",
+      "hero_glb_assets": [
+        "bronze_spear.glb",
+        "obsidian_shield.glb"
+      ],
+      "lighting_preset": "torch_throne_hall",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep31",
+      "slug": "dashcam_insurance_scam",
+      "arabic_title": "السبب الحقيقي الذي جعل السائقين يركّبون كاميرات على الزجاج",
+      "environment_biome": "icy_city_intersection_3d",
+      "hero_glb_assets": [
+        "sedan_car.glb",
+        "dashcam_hud.glb"
+      ],
+      "lighting_preset": "space_sci_fi_hud",
+      "signature_moves": [
+        "BULLET_TRACK",
+        "HOLD_PUSH"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep32",
+      "slug": "ship_bulbous_bow_physics",
+      "arabic_title": "النتوء الغريب في مقدمة السفن الذي يوفّر ملايين الأطنان من الوقود",
+      "environment_biome": "open_ocean_cargo_ship",
+      "hero_glb_assets": [
+        "cargo_hull_bow.glb",
+        "wave_cancellation.glb"
+      ],
+      "lighting_preset": "canyon_noon_heat",
+      "signature_moves": [
+        "CUTAWAY_ORBIT",
+        "CRANE_REVEAL"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "ep33",
+      "slug": "lighthouse_fresnel_lens",
+      "arabic_title": "العدسة الزجاجية التي أنقذت آلاف السفن بلمبة واحدة صغيرة",
+      "environment_biome": "rocky_cliff_lighthouse_storm",
+      "hero_glb_assets": [
+        "fresnel_lens_prism.glb",
+        "light_beam_volumetric.glb"
+      ],
+      "lighting_preset": "torch_throne_hall",
+      "signature_moves": [
+        "CRANE_REVEAL",
+        "CUTAWAY_ORBIT"
+      ],
+      "status": "queued"
+    }
+  ]
+}

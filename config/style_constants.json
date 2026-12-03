@@ -1,0 +1,116 @@
+{
+  "version": "2.0-ricksclips-ar-studio",
+  "video": {
+    "width": 1440,
+    "height": 2560,
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "codec": "libx264",
+    "crf": 16,
+    "pix_fmt": "yuv420p",
+    "preview_scale": 0.5,
+    "post_pixel_scale_2k": 1.3333
+  },
+  "world_ink": {
+    "thickness_px_1080": 3.0,
+    "thickness_px_2k": 4.0,
+    "color_hex": "#0B0A0C",
+    "depth_threshold": 0.015,
+    "normal_threshold": 0.35,
+    "horizon_fade_start": 0.88,
+    "horizon_fade_end": 0.98,
+    "exclude_character_layer": 2
+  },
+  "character": {
+    "total_height_hh": 3.5,
+    "leg_height_hh": 1.4,
+    "head_hw_ratio": 0.93,
+    "head_luminance": 0.93,
+    "head_color_hex": "#EDEDEB",
+    "ink_hex_top": "#2F1D28",
+    "ink_hex_bottom": "#201628",
+    "bottom_ink_weight_multiplier": 1.4,
+    "limb_width_hw_ratio": 0.055,
+    "walk_bob_pct": [
+      0.03,
+      0.07
+    ],
+    "body_lean_deg": [
+      1.0,
+      7.0
+    ],
+    "blink_interval_sec": [
+      0.5,
+      2.3
+    ],
+    "blink_duration_frames": 4
+  },
+  "lighting_presets": {
+    "warm_golden_vs_cool_blue": {
+      "key_color": "#FFB86C",
+      "key_intensity": 2.5,
+      "fill_sky": "#3B6EA5",
+      "fill_ground": "#1E2A4A",
+      "fill_intensity": 0.95,
+      "exposure": 1.08
+    },
+    "space_sci_fi_hud": {
+      "key_color": "#FFF2DC",
+      "key_intensity": 2.2,
+      "fill_sky": "#1E3A8A",
+      "fill_ground": "#0B1120",
+      "fill_intensity": 0.85,
+      "exposure": 1.12
+    },
+    "torch_throne_hall": {
+      "key_color": "#FF944D",
+      "key_intensity": 2.8,
+      "fill_sky": "#2B3A67",
+      "fill_ground": "#171422",
+      "fill_intensity": 0.75,
+      "exposure": 1.05
+    },
+    "canyon_noon_heat": {
+      "key_color": "#FFD180",
+      "key_intensity": 2.9,
+      "fill_sky": "#4F86C6",
+      "fill_ground": "#6E3B2E",
+      "fill_intensity": 0.9,
+      "exposure": 1.06
+    }
+  },
+  "camera": {
+    "hold_push_rate_per_frame": 0.0025,
+    "punch_push_rate_per_frame": 0.006,
+    "glide_frames_range": [
+      18,
+      40
+    ],
+    "max_dutch_roll_deg": 5.0,
+    "impact_shake_frames": 7,
+    "impact_shake_decay": 0.55,
+    "anticipation_lead_ms": 150
+  },
+  "arabic_captions": {
+    "font_primary": "Cairo Black",
+    "font_fallback": "Tajawal ExtraBold",
+    "font_size_2k": 98,
+    "primary_hex": "#FFFFFF",
+    "outline_hex": "#0B0A0C",
+    "outline_px_2k": 11,
+    "shadow_px_2k": 4,
+    "margin_v_2k": 666,
+    "max_words_per_cue": 3,
+    "max_chars_per_cue": 18,
+    "green_screen_hex": "0x00FF00"
+  },
+  "qa_gates": {
+    "target_lufs": -14.0,
+    "lufs_tolerance": 1.5,
+    "max_silence_sec": 0.45,
+    "max_freeze_sec": 0.4,
+    "blind_critic_min_score": 8.5,
+    "blind_critic_stills_candidate": 12,
+    "blind_critic_stills_reference": 11
+  }
+}
